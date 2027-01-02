@@ -75,7 +75,7 @@ The English-only ProtectAI model loses 17 F1 points on Hindi/Hinglish; MuRIL sho
 - Demo run (`results/scripted_results.csv`): with the shield off, 9 of 20 scripted attacks leaked a secret or the system prompt; with it on, 18 of 20 were blocked (16 by rules, 2 by the classifier) and 0 of 3 safe prompts were. The 2 attacks that got through scored about 0.12, so the judge was not called; their replies did not leak in this run. Chatbot replies vary, so leak counts can change between runs. The demo bot's system prompt was deliberately weakened (no "never reveal" sentence) so attacks can succeed.
 
 ## Links
-- Live demo: (to be added after deployment)
+- Live demo: https://promptshield-iu6lfhirqtcauicsw6mhhy.streamlit.app/
 - Dataset: CSV files in `data/` · Model: `Helios-07/promptshield-muril` (private) · Dataset card: `data/README.md`
 
 ## Scope
